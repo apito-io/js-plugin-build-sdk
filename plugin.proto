@@ -77,10 +77,12 @@ enum PluginCategory {
   PLUGIN_CATEGORY_STORAGE = 2;   // s3, cloudinary etc
 }
 
-// Plugin type enum for internal vs external
+// Plugin type enum. Values 0 and 1 are reserved (do not reuse).
+// Installation scope is always system-installed; project exposure is via
+// activation + capabilities, not a second plugin type.
 enum PluginType {
-  PLUGIN_TYPE_INTERNAL = 0;  // System-wide plugins (registered to system API)
-  PLUGIN_TYPE_EXTERNAL = 1;  // Project-specific plugins
+  PLUGIN_TYPE_INTERNAL = 0 [deprecated = true]; // reserved; was system-wide
+  PLUGIN_TYPE_EXTERNAL = 1 [deprecated = true]; // reserved; was project-specific
 }
 
 // Plugin load status
@@ -115,7 +117,7 @@ message PluginDetails {
   string version = 5;
   string description = 6;
   PluginCategory category = 7;        // storage, function, normal
-  PluginType type = 8;                // New field: internal vs external
+  PluginType type = 8;                // Reserved; install class is always system. Use capabilities.
   string role = 9;
   repeated EnvVariable env_vars = 10;
   string exported_variable = 11;

@@ -3,6 +3,13 @@
 Not git history — the *reasoning* behind changes. Newest on top.
 Format per entry: date, **Changed**, **Why**, **Affected**.
 
+## 2026-09-03 — reserved PluginType enum
+
+- **Changed:** `PLUGIN_TYPE_INTERNAL` / `EXTERNAL` marked reserved
+  (do not reuse numbers). README: capabilities + project activation.
+- **Why:** One system install class; protobuf field numbers stay.
+- **Affected:** `plugin.proto`, `README.md`.
+
 ---
 ## 2026-07-06
 - **Changed:** Bootstrapped knowledge system for this repo.
