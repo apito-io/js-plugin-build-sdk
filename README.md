@@ -1,6 +1,8 @@
 # Apito JavaScript Plugin Build SDK
 
-A simplified JavaScript/Node.js SDK for building HashiCorp plugins for the Apito Engine. This SDK abstracts away all the boilerplate code and provides a clean, easy-to-use interface for plugin developers.
+Write Apito engine plugins in JavaScript.
+
+A JavaScript SDK for building HashiCorp plugins for the Apito Engine. This SDK abstracts away the boilerplate and provides an interface for plugin developers.
 
 Install once on the engine as a **system plugin**. Declare `capabilities` in `config.yml` (not `type: project`). Activate per project from Console Project Settings → Plugins. Docs: https://apito.io/docs/platform/plugins/
 
@@ -644,4 +646,4 @@ This SDK is part of the Apito Engine project.
 
 ## Support
 
-For questions and support, please visit the [Apito Documentation](https://docs.apito.io) or contact our support team.
+For questions and support, please visit the [Apito Documentation](https://apito.io/docs) or contact our support team.

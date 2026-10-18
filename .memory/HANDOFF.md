@@ -1,5 +1,11 @@
 # js-plugin-build-sdk — Handoff
 
+## License and README (2026-10-18)
+
+- **Done:** Apache LICENSE, `package.json` license field, README opening.
+- **Not done:** No publish or commit.
+- **Do not:** Include `.memory` in the public diff.
+
 ## Branch
 - _TODO_
 

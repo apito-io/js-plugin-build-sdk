@@ -3,6 +3,12 @@
 Not git history — the *reasoning* behind changes. Newest on top.
 Format per entry: date, **Changed**, **Why**, **Affected**.
 
+## 2026-10-18 — JavaScript plugin SDK license
+
+- **Changed:** README opening, Apache-2.0 LICENSE, and `package.json` license field.
+- **Why:** The package was described loosely and the npm license field still said MIT.
+- **Affected:** `README.md`, `LICENSE`, `package.json`. No publish.
+
 ## 2026-09-03 — reserved PluginType enum
 
 - **Changed:** `PLUGIN_TYPE_INTERNAL` / `EXTERNAL` marked reserved
